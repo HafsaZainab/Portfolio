@@ -68,25 +68,8 @@
   </p>
   <p>© 2025 Your Portfolio. All rights reserved.</p>
 </footer>
+<script src="script.js"></script>
     
 </body>
-<script>
-     document.getElementById("contact-form").addEventListener("submit", function(e) {
-    e.preventDefault(); // prevent page reload
 
-    let name = document.getElementById("FullName").value.trim();
-    let email = document.getElementById("Email").value.trim();
-    let message = document.getElementById("Message").value.trim();
-
-    if (name === "" || email === "" || message === "") {
-      alert("⚠️ Please fill in all fields before sending.");
-      return;
-    }
-
-    alert("✅ Thanks " + name + "! Your message has been received.");
-    
-    // reset form
-    this.reset();
-  });
-</script>
 </html>
